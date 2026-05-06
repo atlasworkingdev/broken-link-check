@@ -1,0 +1,29 @@
+{
+  "name": "broken-link-check",
+  "version": "1.0.0",
+  "description": "Crawl a website and find broken links, missing images and scripts, redirect chains and mixed content, with the pages that link to each problem.",
+  "type": "module",
+  "bin": {
+    "broken-link-check": "bin/broken-link-check.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "broken-links",
+    "crawler",
+    "seo",
+    "404",
+    "website",
+    "links",
+    "audit"
+  ],
+  "license": "MIT"
+}
